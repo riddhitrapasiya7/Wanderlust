@@ -107,11 +107,3 @@ cd frontend
 npm install
 npm run dev
 ```
-
-### 4. Build for Production
-
-#### Frontend
-```bash
-cd frontend
-npm run build
-```
